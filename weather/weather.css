@@ -1,0 +1,30 @@
+.ll-weather{padding:clamp(38px,6vw,86px) clamp(20px,8vw,124px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);gap:clamp(30px,6vw,100px);align-items:center;background:#eeeee3;border-block:1px solid #e2dfd2;scroll-margin-top:20px}
+.ll-weather-lede .section-title{font-size:clamp(2.45rem,4.5vw,4rem)}
+.ll-weather-lede .section-intro{max-width:400px}
+.ll-weather-panel{min-width:0;border:1px solid #c9cdbb;border-radius:20px;background:#fbf9f4;overflow:hidden;box-shadow:0 12px 45px #303b2610}
+.ll-weather-main{padding:clamp(18px,3vw,30px);background:linear-gradient(120deg,#e0e6d2,#f3eddb)}
+.ll-weather-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ll-weather-place{font-size:.75rem;font-weight:700;letter-spacing:.06em;color:#465441}
+.ll-weather-state{font-size:.69rem;color:#586248;line-height:1.4}
+.ll-weather-temp{display:flex;justify-content:flex-start;align-items:center;gap:20px;min-height:92px;margin:16px 0}
+.ll-weather-symbol{font-size:3.45rem;line-height:1;font-family:"Segoe UI Emoji","Apple Color Emoji",sans-serif}
+.ll-weather-number{font:clamp(3.3rem,5.6vw,5rem)/.95 Georgia,serif;letter-spacing:-.08em;color:#2b392b}
+.ll-weather-condition{display:block;font-size:.9rem;margin-top:7px;color:#57634c}
+.ll-weather-days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.ll-weather-day{border:1px solid transparent;border-radius:10px;min-width:0;text-align:left;background:#f9f8efb5;color:#2b392b;padding:12px 10px;cursor:pointer;display:grid;gap:6px;justify-items:start}
+.ll-weather-day[aria-pressed="true"]{border-color:#74845e;background:#fcfbf4;box-shadow:0 2px 8px #29372910}
+.ll-weather-day:focus-visible{outline:2px solid #a7593c;outline-offset:2px}
+.ll-weather-day-name{font-size:.75rem;font-weight:650;text-transform:capitalize;white-space:nowrap}
+.ll-weather-day-icon{font-size:1.5rem;line-height:1.4}
+.ll-weather-range{font-size:.88rem;font-weight:650;white-space:nowrap}
+.ll-weather-range small{font-weight:400;color:#6a7361;font-size:.78rem}
+.ll-weather-rain{font-size:.74rem;color:#526b72;white-space:nowrap}
+.ll-weather-note{display:flex;align-items:flex-start;gap:12px;padding:19px clamp(18px,3vw,30px);border-bottom:1px solid #e3dfd4}
+.ll-weather-note-icon{background:#e8ebdb;color:#607250;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none}
+.ll-weather-note strong{font-size:.9rem;font-weight:650}
+.ll-weather-note p{font-size:.81rem;line-height:1.55;margin:5px 0 0;color:#64675b}
+.ll-weather-meta{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px clamp(18px,3vw,30px);font-size:.7rem;color:#696d5e}
+.ll-weather-meta a{color:#80432f;text-underline-offset:3px}
+.ll-weather-empty{font-size:.87rem;color:#4e5749;line-height:1.6}
+@media(max-width:860px){.ll-weather{grid-template-columns:1fr;gap:24px;padding:48px clamp(18px,5vw,44px)}}
+@media(max-width:380px){.ll-weather-main{padding:14px}.ll-weather-day{padding:9px 6px}.ll-weather-range{font-size:.8rem}.ll-weather-day-name{font-size:.69rem}.ll-weather-rain{font-size:.67rem}}
